@@ -121,3 +121,49 @@ Routing
 · ip route 10.16.0.0 255.240.0.0 10.10.0.2
 
 · ip route 0.0.0.0 0.0.0.0 FastEthernet0/1
+
+
+
+
+
+Routing
+
+· ip routing
+
+· ip route 0.0.0.0 0.0.0.0 10.10.0.1
+
+Access-lists
+
+Access-list 117
+
+· access-list 117 remark Permit dhcp, deny access to vlan 18 & 19, permit further traffic from vlan 17
+
+· access-list 117 permit udp any any eq bootps
+
+· access-list 117 deny ip 10.17.0.0 0.0.255.255 10.18.0.0 0.0.255.255
+
+· access-list 117 deny ip 10.17.0.0 0.0.255.255 10.19.0.0 0.0.255.255
+
+· access-list 117 permit ip 10.17.0.0 0.0.255.255 any
+
+· Interface VLAN 17
+
+· Ip access-group 117 in
+
+Access-list 119
+
+· access-list 119 remark Permit access to toetsserver Bennebroek, permit access to beheer-vlan Alkmaar en Bennebroek
+
+· access-list 119 permit ip host 10.19.50.1 host 172.19.50.1
+
+· access-list 119 permit ip host 10.19.50.1 10.31.0.0 0.0.255.255
+
+· access-list 119 permit ip host 10.19.50.1 172.31.0.0 0.0.255.255
+
+· access-list 119 permit ip host 10.19.20.1 10.31.0.0 0.0.255.255
+
+· access-list 119 permit ip host 10.19.20.1 172.31.0.0 0.0.255.255
+
+· Interface VLAN 19
+
+· Ip access-group 119 in
