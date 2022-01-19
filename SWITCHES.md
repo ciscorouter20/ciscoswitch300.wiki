@@ -167,3 +167,37 @@ Access-list 119
 · Interface VLAN 19
 
 · Ip access-group 119 in
+
+
+
+4 Beveiligingsinfrastructuur
+
+Inbraak- en toegangsbeveiliging
+
+De servers zijn geplaatst in een afgesloten ruimte die alleen toegankelijk is voor de beheerders.
+
+Internet- en firewallbeveiliging
+
+Vanaf de computers en de server in het toetslokaal is er geen toegang tot netwerken buiten het toetslokaal. De server en de printer zijn echter wel te benaderen door de beheerders in Alkmaar en Bennebroek.
+
+Vanaf alle plekken buiten het toetslokaal is wel toegang tot internet.
+
+De volgende poorten dienen te zijn geopend.
+
+Interne poorten
+
+80 (http)
+
+443 (https)
+
+53 (dns)
+
+De firewall dient de volgende poorten open te hebben voor het opzetten van een VPN-verbinding.
+
+Externe poorten
+
+500 (isakmp)
+
+50 (esp)
+
+80 (http)
