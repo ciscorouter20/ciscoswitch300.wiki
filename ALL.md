@@ -127,3 +127,7 @@ Ip adres koppelen aan publieke ip adressen via NAT genaamd Static NAT
 
 Ip nat inside source static 10.0.0.0 ( prive ip) 88.86.86.40 (publiek)
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Router ospf 1 Network 10.0.0.0 0.255.255.255 area 0 Network 11.0.0.0 0.255.255.255 area 0 Network 12.0.0.0 0.255.255.255 area 0 Network 13.0.0.0 0.255.255.255 area 0
+
+Voor elke router
