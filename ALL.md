@@ -131,3 +131,17 @@ Ip nat inside source static 10.0.0.0 ( prive ip) 88.86.86.40 (publiek)
 Router ospf 1 Network 10.0.0.0 0.255.255.255 area 0 Network 11.0.0.0 0.255.255.255 area 0 Network 12.0.0.0 0.255.255.255 area 0 Network 13.0.0.0 0.255.255.255 area 0
 
 Voor elke router
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Router backup Het toekennen van werkelijke ip adres: Interface fastethernet 0/0 Ip address 192.168.0.10 255.255.255.0
+
+Het virtuele adres voor group 1: Standby 1 ip 192.168.0.1
+
+Prioritynummer instellen:
+
+Standby 1 priority 105 bij router 2 100
+
+Preemt instellen:
+
+Standby 1 preemt
+
+Track instellen op welke geen backup moet krijgen Standby 1 track fastethernet 0/1
