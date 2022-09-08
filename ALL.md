@@ -45,7 +45,7 @@ acces-list permit 100 ip any any
 
 Controleren van de acceslist:
 
-Show running-config
+show running config
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 VPN GRE
 
