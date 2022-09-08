@@ -132,7 +132,9 @@ Router ospf 1 Network 10.0.0.0 0.255.255.255 area 0 Network 11.0.0.0 0.255.255.2
 
 Voor elke router
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-Router backup Het toekennen van werkelijke ip adres: Interface fastethernet 0/0 Ip address 192.168.0.10 255.255.255.0
+Router backup 
+
+Het toekennen van werkelijke ip adres: Interface fastethernet 0/0 Ip address 192.168.0.10 255.255.255.0
 
 Het virtuele adres voor group 1: Standby 1 ip 192.168.0.1
 
@@ -143,5 +145,18 @@ Standby 1 priority 105 bij router 2 100
 Preemt instellen:
 
 Standby 1 preemt
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Switchport security De poorten moeten eerst in acces mode worden gezet Interface range fastethernet 0/1-24 switchport mode acces
 
+De beveiliging moet nu geactiveerd worden Switchport port-security
+
+Het aantal gebruikers wat maximaal is toegestaan. Switport port-security maxium 2
+
+Aangeven dat de mac-adressen opgeslagen moeten worden Switchport port security mac adress sticky
+
+Als er een overtreding wordt gedecteerd moet de poort direct geblokkeerd worden Switchport port security violation shutdown
+
+Aangeven welke vlans toegestaan zijn op de de verbinding Interface gigaethernet 0/1 switchport trunk allowed vlan 5,10,15,20,25
+
+Controleren welke vlans op trunk zitten Show interfaces trunk
 Track instellen op welke geen backup moet krijgen Standby 1 track fastethernet 0/1
